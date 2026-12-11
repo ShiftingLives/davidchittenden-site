@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://davidchittenden.com.au/sitemap.xml
+Sitemap: https://davidchittenden.com/sitemap.xml
